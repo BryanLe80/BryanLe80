@@ -33,6 +33,8 @@ jobs:
           outputs: |
             dist/snake-light.svg?color_snake=#1f2328&color_dots=#eef0f3,#cfe8ff,#9ccfff,#5aaef7,#1f78d1
             dist/snake-dark.svg?palette=github-dark&color_snake=#e6edf3&color_dots=#161b22,#0c2d48,#11497a,#2f81d4,#79c0ff
+      - name: Crop snake to the grid
+        run: node scripts/crop-snake.mjs dist/snake-light.svg dist/snake-dark.svg
       # This replaces the whole output branch, so every file the README links must be built in this job.
       - uses: crazy-max/ghaction-github-pages@v4
         with:

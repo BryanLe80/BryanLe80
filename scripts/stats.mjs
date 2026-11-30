@@ -35,7 +35,7 @@ function renderStats(d, dark) {
       [n(d.contributions), "contributions", "~" + Math.round(d.contributions / d.days) + " a day"],
       [n(d.merged), "pull requests merged", (d.opened ? Math.round(100 * d.merged / d.opened) + "% of " + n(d.opened) + " opened" : "none opened yet")],
       [n(d.reviewed), "pull requests reviewed", "written by other people"],
-      [d.bestStreak + " days", "best streak", n(d.peak) + " on the busiest day"]
+      [d.bestStreak + " days", "in a row with contributions", n(d.peak) + " on the busiest day"]
     ];
     const cw = W / cols.length;
     const stat = cols.map(([v, l, s], i) => ('<g transform="translate(' + i * cw + ',0)"><text y="62" font-size="32" font-weight="600" fill="' + fg + '">' + v + '</text><text y="86" font-size="13" fill="' + fg + '">' + l + '</text><text y="104" font-size="12" fill="' + mu + '">' + s + "</text></g>")).join("");
