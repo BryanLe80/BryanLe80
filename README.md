@@ -12,6 +12,8 @@ On my own time I build tools for running AI coding agents:
 
 ![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=dea584) ![Swift](https://img.shields.io/badge/Swift-161b22?style=flat-square&logo=swift&logoColor=f05138) ![Svelte](https://img.shields.io/badge/Svelte-161b22?style=flat-square&logo=svelte&logoColor=ff3e00) ![Claude Code](https://img.shields.io/badge/Claude%20Code-161b22?style=flat-square&logo=claude&logoColor=d97757)
 
+<img src="metrics.svg" width="100%" alt="Isometric contribution calendar with streaks and daily averages">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BryanLe80/BryanLe80/output/snake-dark.svg">
   <img alt="A snake eats my contribution calendar" src="https://raw.githubusercontent.com/BryanLe80/BryanLe80/output/snake-light.svg">
